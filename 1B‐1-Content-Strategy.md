@@ -21,5 +21,44 @@ Follow Us on Social Media.
 
 Learn More About Plant Care and Maintenance
 
+## Content outline
+### Universal content 
+1. Header
+* logo
+* Navigation Menu
+  + Home
+  + Product List
+  + Blog
+  + Testimonials
+  + About us
+  + Contact us
 
-
+* Search Product
+2. Footer
+* Contact Information
+* Quick Links
+  + Privacy Policy
+  + FAQ
+* Social Media Icons
+* Site Maps
+### Home Page
+* Hero Image with Welcome Message
+* Featured Products
+* About us
+* Latest Blog
+* Testimonials
+* CTA
+### Product Detail Page
+* Product Images
+* Detailed Description
+* Customer Reviews
+* Related Products
+### Blog Page
+* List of Blog Posts
+* Most Popular Posts
+* CTA to Subscribe to Blog
+### Contact Page
+* Contact Form
+* Map and Address
+* Contact Details (Phone, Email)
+* Operating Hours
