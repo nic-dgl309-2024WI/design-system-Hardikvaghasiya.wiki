@@ -1,8 +1,66 @@
 # Report and project revisions
 ## Tasks
-  * Design System Template
+Design System Template
   * Colour and Accessibility
   * Typography and Accessibility
 ## Feedback
+**Design Template Page**
+  * In the Design Template Page, the identifier does not show that this is the active page.
+
+**Design Template Page - Mobile**
+  * In the Template Page for Mobile view, "About me" and "Demo site" are not shown in the sidebar.
+  * Hover States was not working.
+
+**Colours Page**
+  * The color selection is not appropriate for the client.
+  * There are no multiple class names for colors that have both text and background use.
+  * The correct color combination is not identified.
+  * Text is on top of the background.
+
+**Typography Page**
+  * The typography link is not active on this page.
+  * The body text typeface is not accessible.
+  * There was some defined selection of fonts.
+  * Some utility classes for each font are displayed.
+  * Cannot identify the difference between fonts by visuals alone and there are no examples of each font.
 ## Revisions
+**Design Template Page**
+
+The identifier shows that this is an active page
+    
+![image](https://github.com/nic-dgl309-2024WI/design-system-Hardikvaghasiya/assets/58773340/492a3f67-10db-4b7d-b686-7fb0c5557482)
+
+**Design Template Page - Mobile**
+
+About Me and Demo site are shown in the mobile view sidebar
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-Hardikvaghasiya/assets/58773340/c9d96fa9-6961-4662-9b6f-336c37521b6f)
+
+The hover state in the mobile view is active.
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-Hardikvaghasiya/assets/58773340/283b101f-6c65-4d29-a021-8d14460672ef)
+
+**Colours Page**
+
+* Color selection is appropriate for clients.
+
+* There are multiple class names for colors that have both text and background use.
+
+  `c-bg_primary__text`
+
+  `c-bg-primary-background-color`
+
+  `c-bg__accent`
+
+  `c-bg__subheading`
+
+  `c-button__colors`
+
+  `c-text__highlight`
+
+  `c-bg-secondary__text`
+
+* Correct Color Combination is identified.
+
+
 ## Reflection
