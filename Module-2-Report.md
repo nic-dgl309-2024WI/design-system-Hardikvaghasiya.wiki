@@ -61,6 +61,50 @@ The hover state in the mobile view is active.
   `c-bg-secondary__text`
 
 * Correct Color Combination is identified.
+  
+* The text is on top of the Background.
+
+**Typography Page**
+
+The typography page is active on this page.
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-Hardikvaghasiya/assets/58773340/e102845a-01ba-4400-90b1-028df6b76882)
+
+The body text typeface is accessible.
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-Hardikvaghasiya/assets/58773340/cec6e502-b07e-481b-b873-54d52abef93b)
+
+A defined selection of fonts is used.
+
+`<link
+        href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">`
+
+`<link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">`
+
+Utility class for each font displayed.
+
+  **1. Utility Classes for Playfair Display:**
+
+        .c-u-ff-Playfair-Display: Applies the Playfair Display font family.
+        .c-fw-700: Applies a font weight of 700 (bold).
+        .c-fs-large: Applies a large font size (2.5rem).
+
+  **2. Utility Classes for Quicksand:**
+
+        .c-u-ff-quicksand: Applies the Quicksand font family.
+        .c-fw-400: Applies a font weight of 400 (normal).
+        .c-fs-medium: Applies a medium font size (1rem).
+
+Visual Examples of each font
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-Hardikvaghasiya/assets/58773340/d824e1ad-a8f5-424b-acb8-456ac4aee25d)
+
+## Reflection 
+
+
 
 
 ## Reflection
