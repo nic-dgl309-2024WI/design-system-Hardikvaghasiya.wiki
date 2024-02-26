@@ -104,23 +104,23 @@ Visual Examples of each font
 
 ## Reflection 
 
-1. What did you learn
+1.What did you learn
 
 I learn how to use utility classes and BEM.
 
-2.  What would you do differently?
+2.What would you do differently?
 
 I will use BEM, utility classes, and color variables for every project.
 
-3. Was anything unclear in the instructions?
+3.Was anything unclear in the instructions?
 
 No, there was confusion in utility classes but it was clear later from the instructor.
 
-4.  Did anything really ‘click’ for you in this part of your project?
+4.Did anything really ‘click’ for you in this part of your project?
 
 Yes, I have found utility classes and variables which are very useful.
 
-5.  How are you feeling about your project overall? Any concerns?
+5.How are you feeling about your project overall? Any concerns?
 
 Overall, I feel good about this project because I have learned new things in this project.
 
