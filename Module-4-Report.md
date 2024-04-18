@@ -9,9 +9,11 @@
   * Some very large commit.
   * Some commits have content not included in the message. 
   * Missing caps/ adding extra caps in the message.
+
 **Code**
-Missing some namespaces.
-BEM looks pretty good overall.
+  * Missing some namespaces.
+  * BEM looks pretty good overall.
+
 **Interface**
   * Change the color of the navbar.
   * Change the Hover color of links in the navbar.
